@@ -1,0 +1,6 @@
+@import "tailwindcss";
+
+.navbar-link.active {
+  color: blue;
+  text-decoration: underline;
+}
